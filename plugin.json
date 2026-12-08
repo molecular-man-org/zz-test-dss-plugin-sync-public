@@ -1,6 +1,6 @@
 {
     "id": "zz-test-git-sync-pub",
-    "version": "0.1.2",
+    "version": "0.1.3",
     "meta": {
         "label": "FIX 4.4 messages",
         "description": "POC prototype: reads FIX 4.4 message files (tag=value pairs, separated by SOH or a pipe), one row per message.",
