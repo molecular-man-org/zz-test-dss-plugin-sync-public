@@ -3,7 +3,7 @@
     "version": "0.1.5",
     "meta": {
         "label": "FIX 4.4 messages",
-        "description": "POC prototype: reads FIX 4.4 message files (tag=value pairs, separated by SOH or a pipe), one row per message.",
+        "description": "same-version edit Honker 0",
         "author": "",
         "icon": "icon-puzzle-piece",
         "tags": ["file format", "finance"]
