@@ -12,7 +12,7 @@ import codecs
 import json
 import re
 
-CHUNK_SIZE = 65536
+CHUNK_SIZE = 65536  # edit Honker-1796760201
 SOH = "\x01"
 SEPARATORS = re.compile("[\x01|\r\n]")
 
