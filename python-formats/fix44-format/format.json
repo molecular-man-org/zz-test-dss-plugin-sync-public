@@ -1,0 +1,41 @@
+{
+    "meta": {
+        "label": "FIX 4.4 messages",
+        "description": "POC prototype: one row per FIX 4.4 message.",
+        "icon": "icon-file-text-alt"
+    },
+    "canBeDatasetFormat": true,
+    "canRead": true,
+    "canWrite": false,
+    "canExtractSchema": true,
+    "mime": {
+        "mimeType": "text/plain",
+        "extension": ".fix"
+    },
+    "params": [
+        {
+            "name": "encoding",
+            "label": "Text encoding",
+            "type": "STRING",
+            "defaultValue": "utf-8",
+            "description": "How the characters in the file are stored (FIX is plain ASCII, so utf-8 is right)."
+        },
+        {
+            "name": "column_naming",
+            "label": "Column names",
+            "type": "SELECT",
+            "defaultValue": "name",
+            "selectChoices": [
+                {"value": "name", "label": "Field names (MsgType, SenderCompID, ...)"},
+                {"value": "tag", "label": "Tag numbers (tag_35, tag_49, ...)"}
+            ]
+        },
+        {
+            "name": "extra_tags",
+            "label": "Extra tag numbers",
+            "type": "STRING",
+            "defaultValue": "",
+            "description": "Comma-separated tag numbers to add as columns, for example 11,55,54,38,44. The first value of a repeated tag is used."
+        }
+    ]
+}
