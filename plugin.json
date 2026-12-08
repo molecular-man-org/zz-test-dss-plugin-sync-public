@@ -1,6 +1,6 @@
 {
     "id": "zz-test-git-sync-pub",
-    "version": "0.1.9",
+    "version": "0.1.10",
     "meta": {
         "label": "FIX 4.4 messages",
         "description": "same-version edit Honker 2",
