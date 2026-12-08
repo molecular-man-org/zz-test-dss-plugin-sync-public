@@ -12,7 +12,7 @@ import codecs
 import json
 import re
 
-CHUNK_SIZE = 65536  # edit Tim_Personal_SE_Cloud-1796760229
+CHUNK_SIZE = 65536  # edit Tim_Personal_SE_Cloud-1796760230
 SOH = "\x01"
 SEPARATORS = re.compile("[\x01|\r\n]")
 
